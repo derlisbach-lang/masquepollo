@@ -458,5 +458,12 @@
   "errores": [
    "POST 17841451070922781/media_publish: {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos ciertas actividades para proteger a nuestra comunidad. Avísanos si crees que cometimos un error.', 'error_user_title': 'Se bloqueó la acción', 'fbtrace_id': 'Ab7r_kE5gI5aJ5lyiYexnpg'}"
   ]
+ },
+ "2026-11-28T11:30-historia#0": {
+  "id": "18647498116015502"
+ },
+ "2026-11-28T11:30-historia#fin": {
+  "intentos": 1,
+  "hecho": "2026-11-28 12:10"
  }
 }

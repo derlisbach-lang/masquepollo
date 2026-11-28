@@ -218,3 +218,6 @@
 2026-11-28 11:15:14 PUBLICANDO 2026-11-28T10:30-feed (Tríptico: Nuestras sucursales)
 2026-11-28 11:16:09 ERROR 2026-11-28T10:30-feed#0: POST 17841451070922781/media_publish: {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos ciertas actividades para proteger a nuestra comunidad. Avísanos si crees que cometimos un error.', 'error_user_title': 'Se bloqueó la acción', 'fbtrace_id': 'Ab7r_kE5gI5aJ5lyiYexnpg'}
 2026-11-28 11:16:09 CON ERRORES 2026-11-28T10:30-feed (Tríptico: Nuestras sucursales)
+2026-11-28 12:10:13 PUBLICANDO 2026-11-28T11:30-historia (Historia: finde)
+2026-11-28 12:10:29 IG historia 2026-11-28T11:30-historia -> 18647498116015502
+2026-11-28 12:10:29 OK 2026-11-28T11:30-historia (Historia: finde)
