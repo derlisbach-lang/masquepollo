@@ -215,3 +215,6 @@
 2026-11-28 11:11:27 PUBLICANDO 2026-11-28T10:30-feed (Tríptico: Nuestras sucursales)
 2026-11-28 11:12:26 ERROR 2026-11-28T10:30-feed#0: POST 17841451070922781/media_publish: {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos ciertas actividades para proteger a nuestra comunidad. Avísanos si crees que cometimos un error.', 'error_user_title': 'Se bloqueó la acción', 'fbtrace_id': 'ADVp3x-jP6NBF1U6M8aflIS'}
 2026-11-28 11:12:26 2026-11-28T10:30-feed: 1 error(es), se reintenta en la próxima corrida (2/3)
+2026-11-28 11:15:14 PUBLICANDO 2026-11-28T10:30-feed (Tríptico: Nuestras sucursales)
+2026-11-28 11:16:09 ERROR 2026-11-28T10:30-feed#0: POST 17841451070922781/media_publish: {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos ciertas actividades para proteger a nuestra comunidad. Avísanos si crees que cometimos un error.', 'error_user_title': 'Se bloqueó la acción', 'fbtrace_id': 'Ab7r_kE5gI5aJ5lyiYexnpg'}
+2026-11-28 11:16:09 CON ERRORES 2026-11-28T10:30-feed (Tríptico: Nuestras sucursales)
