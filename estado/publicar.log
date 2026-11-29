@@ -236,3 +236,6 @@
 2026-11-29 11:15:17 PUBLICANDO 2026-11-29T10:30-feed (Tríptico: Fruta de verdad)
 2026-11-29 11:15:32 ERROR 2026-11-29T10:30-feed#0: POST 17841451070922781/media_publish: {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos ciertas actividades para proteger a nuestra comunidad. Avísanos si crees que cometimos un error.', 'error_user_title': 'Se bloqueó la acción', 'fbtrace_id': 'AcRqdUnNHY0mgYJz6Akqpp3'}
 2026-11-29 11:15:32 CON ERRORES 2026-11-29T10:30-feed (Tríptico: Fruta de verdad)
+2026-11-29 12:10:13 PUBLICANDO 2026-11-29T11:30-historia (Historia: batido-agua)
+2026-11-29 12:10:26 IG historia 2026-11-29T11:30-historia -> 17996029163850706
+2026-11-29 12:10:26 OK 2026-11-29T11:30-historia (Historia: batido-agua)
