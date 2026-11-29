@@ -230,3 +230,6 @@
 2026-11-29 11:10:13 PUBLICANDO 2026-11-29T10:30-feed (Tríptico: Fruta de verdad)
 2026-11-29 11:10:23 ERROR 2026-11-29T10:30-feed#0: POST 17841451070922781/media_publish: {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos ciertas actividades para proteger a nuestra comunidad. Avísanos si crees que cometimos un error.', 'error_user_title': 'Se bloqueó la acción', 'fbtrace_id': 'A9kxFGLgA0yetPaEuMXCi8x'}
 2026-11-29 11:10:23 2026-11-29T10:30-feed: 1 error(es), se reintenta en la próxima corrida (1/3)
+2026-11-29 11:11:08 PUBLICANDO 2026-11-29T10:30-feed (Tríptico: Fruta de verdad)
+2026-11-29 11:11:24 ERROR 2026-11-29T10:30-feed#0: POST 17841451070922781/media_publish: {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos ciertas actividades para proteger a nuestra comunidad. Avísanos si crees que cometimos un error.', 'error_user_title': 'Se bloqueó la acción', 'fbtrace_id': 'ATtj31GiNbT1uYiPpA8OqxN'}
+2026-11-29 11:11:24 2026-11-29T10:30-feed: 1 error(es), se reintenta en la próxima corrida (2/3)
