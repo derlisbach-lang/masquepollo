@@ -1097,6 +1097,81 @@
      "file": "rrss/2026-11-30/historia-1830-pasos.jpg"
     }
    ]
+  },
+  {
+   "id": "2026-12-01T10:30-feed-repo",
+   "fecha": "2026-12-01",
+   "hora": "10:30",
+   "titulo": "Tríptico: ¡Llegó la quincena! (republicado)",
+   "items": [
+    {
+     "kind": "ig_tri",
+     "pieces": [
+      {
+       "file": "rrss/2026-11-30/feed-3-derecha.jpg",
+       "caption": "Box 1, 2, 3 o 4: ¿cuál te toca esta quincena? Contanos 👇\n#MásRicoMásJugoso #QuéMásPollo #Quincena"
+      },
+      {
+       "file": "rrss/2026-11-30/feed-2-centro.jpg",
+       "caption": "¡A celebrar! Big Full Box a ₡5.950 📦\n#MásRicoMásJugoso #QuéMásPollo"
+      },
+      {
+       "file": "rrss/2026-11-30/feed-1-izquierda.jpg",
+       "caption": "¡Llegó la quincena! Y se celebra como se debe: con una Big Full Box para compartir 📦 ₡5.950\n\nBox 1: 1/2 kg de pollo + papas + hamburguesa + plátanos\nBox 2: 1/2 kg de pollo + papas + burrito\nBox 3: 300 g de pollo + hamburguesa + taco + plátanos\nBox 4: 1/2 kg de pollo + plátanos + hamburguesa + papas\n\nPedila hoy: enlace en la bio 👆 o por WhatsApp\n📍 Caribe 8989-8177 · 📍 Astúa Pirie 7129-6731\n#MásRicoMásJugoso #QuéMásPollo #Quincena"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02T10:30-feed-repo",
+   "fecha": "2026-12-02",
+   "hora": "10:30",
+   "titulo": "Tríptico: Nuestras sucursales (republicado)",
+   "items": [
+    {
+     "kind": "ig_tri",
+     "pieces": [
+      {
+       "file": "rrss/2026-11-28/feed-3-derecha.jpg",
+       "caption": "Caribe: todos los días 11:00 a. m. a 8:00 p. m. · Astúa Pirie: todos los días 11:30 a. m. a 8:30 p. m.\n#MásRicoMásJugoso #QuéMásPollo"
+      },
+      {
+       "file": "rrss/2026-11-28/feed-2-centro.jpg",
+       "caption": "¡Visitanos! Te esperamos todos los días 📍\n#MásRicoMásJugoso #QuéMásPollo"
+      },
+      {
+       "file": "rrss/2026-11-28/feed-1-izquierda.jpg",
+       "caption": "¡Cerquita de vos! Dos sucursales para que tu pollo llegue rápido y calientito:\n\n📍 Caribe · todos los días 11:00 a. m. a 8:00 p. m. · WhatsApp 8989-8177\n📍 Astúa Pirie · todos los días 11:30 a. m. a 8:30 p. m. · WhatsApp 7129-6731\n\n#MásRicoMásJugoso #QuéMásPollo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03T10:30-feed-repo",
+   "fecha": "2026-12-03",
+   "hora": "10:30",
+   "titulo": "Tríptico: Fruta de verdad (republicado)",
+   "items": [
+    {
+     "kind": "ig_tri",
+     "pieces": [
+      {
+       "file": "rrss/2026-11-29/feed-3-derecha.jpg",
+       "caption": "En agua ₡1.500 · En leche ₡2.000 · Con helado ₡2.600. ¡Elegí el tuyo! 🥤\n#MásRicoMásJugoso #QuéMásPollo"
+      },
+      {
+       "file": "rrss/2026-11-29/feed-2-centro.jpg",
+       "caption": "Batidos de 24 oz desde ₡1.500 🍓🥭\n#MásRicoMásJugoso #QuéMásPollo #Batidos"
+      },
+      {
+       "file": "rrss/2026-11-29/feed-1-izquierda.jpg",
+       "caption": "Fruta de verdad 🍓🥭🍌 Batidos de 24 oz para acompañar tu comida o para la tarde:\n\n🥤 En agua ₡1.500\n🥛 En leche ₡2.000\n🍦 Con helado ₡2.600\n\nPreguntá los sabores por WhatsApp\n📍 Caribe 8989-8177 · 📍 Astúa Pirie 7129-6731\n#MásRicoMásJugoso #QuéMásPollo #Batidos"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
