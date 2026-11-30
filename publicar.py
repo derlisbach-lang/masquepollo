@@ -75,6 +75,20 @@ def url_ok(f):
 
 
 # ---------- Instagram ----------
+def ig_publish(cid):
+    """media_publish sin duplicados: Instagram a veces responde error (p. ej. 2207051 'Se bloqueó la acción')
+    pero la publicación SÍ sale. Si el contenedor quedó PUBLISHED, se toma como hecho y no se reintenta."""
+    try:
+        return api('POST', f'{IG}/media_publish', {'creation_id': cid})['id']
+    except Exception:
+        time.sleep(8)
+        s = api('GET', cid, {'fields': 'status_code'}, ok_error=True)
+        if s.get('status_code') == 'PUBLISHED':
+            ult = api('GET', f'{IG}/media', {'fields': 'id', 'limit': 1}, ok_error=True).get('data') or [{}]
+            log(f'IG: media_publish dio error pero el contenedor {cid} quedó PUBLICADO; no se reintenta')
+            return ult[0].get('id') or f'publicado:{cid}'
+        raise
+
 def ig_wait(cid, minutos=10):
     fin = time.time() + minutos * 60
     while time.time() < fin:
@@ -98,7 +112,7 @@ def ig_image(f, caption=None, story=False):
         p['caption'] = caption
     cid = api('POST', f'{IG}/media', p)['id']
     ig_wait(cid)
-    return api('POST', f'{IG}/media_publish', {'creation_id': cid})['id']
+    return ig_publish(cid)
 
 def run(s, est):
     """Publica un horario. Devuelve True si quedó cerrado con errores definitivos."""
