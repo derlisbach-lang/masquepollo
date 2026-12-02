@@ -272,3 +272,6 @@
 2026-12-01 11:15:14 PUBLICANDO 2026-12-01T10:30-feed-repo (Tríptico: ¡Llegó la quincena! (republicado))
 2026-12-01 11:15:31 ERROR 2026-12-01T10:30-feed-repo#0: POST 17841451070922781/media_publish: {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos ciertas actividades para proteger a nuestra comunidad. Avísanos si crees que cometimos un error.', 'error_user_title': 'Se bloqueó la acción', 'fbtrace_id': 'ABeeA1sSY4heVX7lN_HSGmN'}
 2026-12-01 11:15:31 CON ERRORES 2026-12-01T10:30-feed-repo (Tríptico: ¡Llegó la quincena! (republicado))
+2026-12-02 11:10:14 PUBLICANDO 2026-12-02T10:30-feed-repo (Tríptico: Nuestras sucursales (republicado))
+2026-12-02 11:10:32 ERROR 2026-12-02T10:30-feed-repo#0: POST 17841451070922781/media_publish: {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos ciertas actividades para proteger a nuestra comunidad. Avísanos si crees que cometimos un error.', 'error_user_title': 'Se bloqueó la acción', 'fbtrace_id': 'AO3mhMU16AMZOcyzB8wGk4g'}
+2026-12-02 11:10:32 2026-12-02T10:30-feed-repo: 1 error(es), se reintenta en la próxima corrida (1/3)
