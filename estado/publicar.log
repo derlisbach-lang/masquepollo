@@ -287,3 +287,6 @@
 2026-12-03 11:11:14 PUBLICANDO 2026-12-03T10:30-feed-repo (Tríptico: Fruta de verdad (republicado))
 2026-12-03 11:11:35 ERROR 2026-12-03T10:30-feed-repo#0: POST 17841451070922781/media_publish: {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos ciertas actividades para proteger a nuestra comunidad. Avísanos si crees que cometimos un error.', 'error_user_title': 'Se bloqueó la acción', 'fbtrace_id': 'A7HdlHrcylSNO5-6VvYe9Uj'}
 2026-12-03 11:11:35 2026-12-03T10:30-feed-repo: 1 error(es), se reintenta en la próxima corrida (2/3)
+2026-12-03 11:15:14 PUBLICANDO 2026-12-03T10:30-feed-repo (Tríptico: Fruta de verdad (republicado))
+2026-12-03 11:15:31 ERROR 2026-12-03T10:30-feed-repo#0: POST 17841451070922781/media_publish: {'message': 'Application request limit reached', 'code': 4, 'type': 'OAuthException', 'error_subcode': 2207051, 'is_transient': False, 'error_user_msg': 'Restringimos ciertas actividades para proteger a nuestra comunidad. Avísanos si crees que cometimos un error.', 'error_user_title': 'Se bloqueó la acción', 'fbtrace_id': 'AndpbQgQGQb1uMeZVpFLcHt'}
+2026-12-03 11:15:31 CON ERRORES 2026-12-03T10:30-feed-repo (Tríptico: Fruta de verdad (republicado))
